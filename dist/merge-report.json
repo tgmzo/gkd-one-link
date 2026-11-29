@@ -1,7 +1,7 @@
 {
   "subscription_id": 199427417,
-  "version": 16,
-  "payload_sha256": "d48c12f99cd7deb552ebc7a38ccdeba2422c6e47cfda9c4d2b351583d20b72ee",
+  "version": 17,
+  "payload_sha256": "f345e0f34754c72d6298f3421a4675ff45cc5a062de7bf5b87eb7a143d787383",
   "policy": "First source wins each complete app; only the first source supplies global groups; category names are unioned in priority order.",
   "sources": [
     {
@@ -12,16 +12,16 @@
       "ref": "main",
       "license": "Project authorization supplied by maintainer; see licenses/Lin-arm-permission.md",
       "authorization_record": "licenses/Lin-arm-permission.md",
-      "commit_sha": "a16813b1228e75b70474f141e3456f948f15bfbd",
-      "resolved_url": "https://raw.githubusercontent.com/Lin-arm/GKD_subscription/a16813b1228e75b70474f141e3456f948f15bfbd/dist/gkd.json5",
+      "commit_sha": "8184705c62b2240ace596c74ee531d3b66d7b6c0",
+      "resolved_url": "https://raw.githubusercontent.com/Lin-arm/GKD_subscription/8184705c62b2240ace596c74ee531d3b66d7b6c0/dist/gkd.json5",
       "corresponding_source_archive": null,
       "archive_sha256": null,
       "upstream_id": 667,
-      "upstream_version": 647,
-      "sha256": "652b661eb2c4939e87004231ac45c36378edcdfacfd290c1d26c7e0cbfef8b1a",
-      "app_count": 1013,
+      "upstream_version": 648,
+      "sha256": "9d791738a92f0474b55fbad26e8f71d0e39d0690d93b3657dc61a470196c0bd3",
+      "app_count": 1014,
       "global_group_count": 3,
-      "contributed_apps": 1013,
+      "contributed_apps": 1014,
       "skipped_apps": 0
     },
     {
@@ -59,8 +59,8 @@
       "sha256": "5624137f8c70566a8dc985990dd18571600efa1c76129734703533ca5ee71c23",
       "app_count": 610,
       "global_group_count": 3,
-      "contributed_apps": 51,
-      "skipped_apps": 559
+      "contributed_apps": 50,
+      "skipped_apps": 560
     },
     {
       "key": "meng",
@@ -401,7 +401,7 @@
     "com.fbank.mobile": "lin",
     "com.fcbox.hivebox": "lin",
     "com.fcbox.hiveconsumer": "lin",
-    "com.feeyo.vz.pro.cdm": "gan",
+    "com.feeyo.vz.pro.cdm": "lin",
     "com.feicui.vdhelper": "lin",
     "com.feiyu.morin": "lin",
     "com.fenbi.android.leo": "lin",
