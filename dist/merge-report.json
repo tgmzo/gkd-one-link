@@ -1,7 +1,7 @@
 {
   "subscription_id": 199427417,
-  "version": 26,
-  "payload_sha256": "958351e012049e7ad6ac3cad926d2f203122e4e8c378611f59246a405f06177d",
+  "version": 27,
+  "payload_sha256": "d19b28a65b0ba532716f4b81fbae8abf864720354600b4fd775e9fd909db1bbe",
   "policy": "First source wins each complete app; only the first source supplies global groups; category names are unioned in priority order.",
   "sources": [
     {
@@ -12,16 +12,16 @@
       "ref": "main",
       "license": "Project authorization supplied by maintainer; see licenses/Lin-arm-permission.md",
       "authorization_record": "licenses/Lin-arm-permission.md",
-      "commit_sha": "de26b55a015fbe84a52bd422623a0c5f7c2c51a0",
-      "resolved_url": "https://raw.githubusercontent.com/Lin-arm/GKD_subscription/de26b55a015fbe84a52bd422623a0c5f7c2c51a0/dist/gkd.json5",
+      "commit_sha": "76b712b6e4377e7220a2481cb6e9f2a11f74487b",
+      "resolved_url": "https://raw.githubusercontent.com/Lin-arm/GKD_subscription/76b712b6e4377e7220a2481cb6e9f2a11f74487b/dist/gkd.json5",
       "corresponding_source_archive": null,
       "archive_sha256": null,
       "upstream_id": 667,
-      "upstream_version": 658,
-      "sha256": "d8fd509c18f2075d2884443810801e06896276b0bb2a6cd1b793af1e68902ef5",
-      "app_count": 1021,
+      "upstream_version": 660,
+      "sha256": "83f09dcef7c01e1aa244c2b70ad36d1a1a7ac49b583076a15193aebb6488ca78",
+      "app_count": 1023,
       "global_group_count": 3,
-      "contributed_apps": 1021,
+      "contributed_apps": 1023,
       "skipped_apps": 0
     },
     {
@@ -369,6 +369,7 @@
     "com.dz.xmbnxj": "lin",
     "com.easi.customer": "lin",
     "com.eastmoney.android.berlin": "lin",
+    "com.eastmoney.android.choice": "lin",
     "com.eastmoney.android.fund": "lin",
     "com.ecellsz.watch.guard": "gan",
     "com.ecitic.bank.mobile": "lin",
@@ -710,6 +711,7 @@
     "com.nowcasting.activity": "lin",
     "com.nowcoder.app.florida": "gan",
     "com.nursinghome.monitor": "lin",
+    "com.oceanwing.soundcore": "lin",
     "com.oidalmn.donrv": "lin",
     "com.okii.watch.global": "lin",
     "com.onecard.hainan": "gan",
@@ -1162,8 +1164,8 @@
     "zhongxinjiantou.szkingdom.android.newphone": "lin",
     "zte.com.market": "lin"
   },
-  "app_count": 1078,
-  "app_group_count": 2629,
+  "app_count": 1080,
+  "app_group_count": 2633,
   "global_group_count": 3,
   "warnings": [
     "gan.apps[com.kuangxiangciweimao.novel].groups[key=5].rules[0]: missing actionCdKey [2]; preserved upstream behavior",
