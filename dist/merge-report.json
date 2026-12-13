@@ -1,7 +1,7 @@
 {
   "subscription_id": 199427417,
-  "version": 27,
-  "payload_sha256": "d19b28a65b0ba532716f4b81fbae8abf864720354600b4fd775e9fd909db1bbe",
+  "version": 28,
+  "payload_sha256": "c84c9c4e5e9c5f593867b428f5a4774e471331e5d4c8206c1cc404b603c57460",
   "policy": "First source wins each complete app; only the first source supplies global groups; category names are unioned in priority order.",
   "sources": [
     {
@@ -12,13 +12,13 @@
       "ref": "main",
       "license": "Project authorization supplied by maintainer; see licenses/Lin-arm-permission.md",
       "authorization_record": "licenses/Lin-arm-permission.md",
-      "commit_sha": "76b712b6e4377e7220a2481cb6e9f2a11f74487b",
-      "resolved_url": "https://raw.githubusercontent.com/Lin-arm/GKD_subscription/76b712b6e4377e7220a2481cb6e9f2a11f74487b/dist/gkd.json5",
+      "commit_sha": "79a54aeda3da9873105caa3393adbc520f7d8ff5",
+      "resolved_url": "https://raw.githubusercontent.com/Lin-arm/GKD_subscription/79a54aeda3da9873105caa3393adbc520f7d8ff5/dist/gkd.json5",
       "corresponding_source_archive": null,
       "archive_sha256": null,
       "upstream_id": 667,
-      "upstream_version": 660,
-      "sha256": "83f09dcef7c01e1aa244c2b70ad36d1a1a7ac49b583076a15193aebb6488ca78",
+      "upstream_version": 661,
+      "sha256": "a4e860bb0c5e4ae71fed3974cfd2434bbc249d7457f8ebed23a92dae5e482ae0",
       "app_count": 1023,
       "global_group_count": 3,
       "contributed_apps": 1023,
