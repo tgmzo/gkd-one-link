@@ -1,7 +1,7 @@
 {
   "subscription_id": 199427417,
-  "version": 30,
-  "payload_sha256": "8d1697ff88eafaf54a28a21ceb17ff480e6e10a05e2b496adc57918642c2597c",
+  "version": 31,
+  "payload_sha256": "c8beed8052047ccc117b9ea6c9cef28fac0832abdbf9fa4b2768c5fd9e673116",
   "policy": "First source wins each complete app; only the first source supplies global groups; category names are unioned in priority order.",
   "sources": [
     {
@@ -12,16 +12,16 @@
       "ref": "main",
       "license": "Project authorization supplied by maintainer; see licenses/Lin-arm-permission.md",
       "authorization_record": "licenses/Lin-arm-permission.md",
-      "commit_sha": "21cfa7db54455fa06ed1b966a528abdc46f3a192",
-      "resolved_url": "https://raw.githubusercontent.com/Lin-arm/GKD_subscription/21cfa7db54455fa06ed1b966a528abdc46f3a192/dist/gkd.json5",
+      "commit_sha": "d75b84960f1da8028f6e9aa041d679f592257c6c",
+      "resolved_url": "https://raw.githubusercontent.com/Lin-arm/GKD_subscription/d75b84960f1da8028f6e9aa041d679f592257c6c/dist/gkd.json5",
       "corresponding_source_archive": null,
       "archive_sha256": null,
       "upstream_id": 667,
-      "upstream_version": 664,
-      "sha256": "159ab09ee1c68656cb24a64dfab0b505d482599de64f65377895a01b428cde2d",
-      "app_count": 1024,
+      "upstream_version": 665,
+      "sha256": "92b5e6d99d04b92adf142d80c825dc2344165bb77049a74258451b94c45118b7",
+      "app_count": 1025,
       "global_group_count": 3,
-      "contributed_apps": 1024,
+      "contributed_apps": 1025,
       "skipped_apps": 0
     },
     {
@@ -590,6 +590,7 @@
     "com.kugou.android.lite": "lin",
     "com.kurogame.kjq": "lin",
     "com.ky.medical.reference": "lin",
+    "com.kylin.read": "lin",
     "com.kylindev.totalk": "lin",
     "com.lanjinger.choiassociatedpress": "lin",
     "com.lanlanys.app": "lin",
@@ -1165,8 +1166,8 @@
     "zhongxinjiantou.szkingdom.android.newphone": "lin",
     "zte.com.market": "lin"
   },
-  "app_count": 1081,
-  "app_group_count": 2640,
+  "app_count": 1082,
+  "app_group_count": 2645,
   "global_group_count": 3,
   "warnings": [
     "gan.apps[com.kuangxiangciweimao.novel].groups[key=5].rules[0]: missing actionCdKey [2]; preserved upstream behavior",
