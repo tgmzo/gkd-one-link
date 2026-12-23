@@ -1,7 +1,7 @@
 {
   "subscription_id": 199427417,
-  "version": 34,
-  "payload_sha256": "9faf51c2ddac05f3f98ecf9268db6de999b8b2356720591544ca95e775d60de0",
+  "version": 35,
+  "payload_sha256": "b6ee3540cc38c41b3b64c6e3fc9e05278898ab31133a91590492c6946b4ab70d",
   "policy": "First source wins each complete app; only the first source supplies global groups; category names are unioned in priority order.",
   "sources": [
     {
@@ -12,13 +12,13 @@
       "ref": "main",
       "license": "Project authorization supplied by maintainer; see licenses/Lin-arm-permission.md",
       "authorization_record": "licenses/Lin-arm-permission.md",
-      "commit_sha": "3c3d61062ae2b8b3040e9108a3c5b69ce5ab4828",
-      "resolved_url": "https://raw.githubusercontent.com/Lin-arm/GKD_subscription/3c3d61062ae2b8b3040e9108a3c5b69ce5ab4828/dist/gkd.json5",
+      "commit_sha": "14d7c2556fefe8b4853b7c7901062c759e916efe",
+      "resolved_url": "https://raw.githubusercontent.com/Lin-arm/GKD_subscription/14d7c2556fefe8b4853b7c7901062c759e916efe/dist/gkd.json5",
       "corresponding_source_archive": null,
       "archive_sha256": null,
       "upstream_id": 667,
-      "upstream_version": 668,
-      "sha256": "af224dfaa4516d2e9f852ee1c44f69d971a79902a30ddc92a836cd65c0721109",
+      "upstream_version": 669,
+      "sha256": "0a5eb960dda0287a782b5b332478db1e45689d5b1a6372b14f2a62fd09cdc2c9",
       "app_count": 1026,
       "global_group_count": 3,
       "contributed_apps": 1026,
@@ -1168,7 +1168,7 @@
     "zte.com.market": "lin"
   },
   "app_count": 1083,
-  "app_group_count": 2650,
+  "app_group_count": 2651,
   "global_group_count": 3,
   "warnings": [
     "gan.apps[com.kuangxiangciweimao.novel].groups[key=5].rules[0]: missing actionCdKey [2]; preserved upstream behavior",
