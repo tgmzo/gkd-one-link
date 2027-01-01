@@ -1,7 +1,7 @@
 {
   "id": 199427417,
   "name": "tgmzo 的 GKD 合并订阅",
-  "version": 39,
+  "version": 40,
   "author": "tgmzo；规则作者见仓库致谢",
   "updateUrl": "https://raw.githubusercontent.com/tgmzo/gkd-one-link/main/dist/gkd.json5",
   "checkUpdateUrl": "https://raw.githubusercontent.com/tgmzo/gkd-one-link/main/dist/gkd.version.json5",
@@ -97,6 +97,7 @@
             "https://i.gkd.li/i/23557410",
             "https://i.gkd.li/i/13198082",
             "https://i.gkd.li/i/35394224",
+            "https://i.gkd.li/i/18668852",
             "https://i.gkd.li/i/13421452",
             "https://i.gkd.li/i/24097095",
             "https://i.gkd.li/i/24766641",
@@ -129,7 +130,7 @@
         {
           "key": 1,
           "anyMatches": [
-            "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
+            "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
             "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] <n FrameLayout[childCount>2 && childCount<6][text=null][desc=null] >(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true][width<150 && width>height.times(2)]"
           ],
           "snapshotUrls": [
@@ -141,9 +142,12 @@
             "https://i.gkd.li/i/23549504",
             "https://i.gkd.li/i/30968922",
             "https://i.gkd.li/i/35850701",
+            "https://i.gkd.li/i/14546304",
             "https://i.gkd.li/i/34136348",
             "https://i.gkd.li/i/34367435",
             "https://i.gkd.li/i/35538338",
+            "https://i.gkd.li/i/34514159",
+            "https://i.gkd.li/i/13322227",
             "https://i.gkd.li/i/31332983"
           ]
         },
@@ -5152,8 +5156,8 @@
           "priorityTime": 10000,
           "rules": [
             {
-              "key": 0,
-              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/13842826",
                 "https://i.gkd.li/i/13939089",
@@ -5178,8 +5182,8 @@
               ]
             },
             {
-              "key": 3,
-              "matches": "@ImageView[width<138 && height<138] < * < ViewGroup +(2,3) [childCount=1] >2 [text=\"广告\"][visibleToUser=true]",
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/28050314",
                 "https://i.gkd.li/i/28050323"
@@ -16317,8 +16321,8 @@
               "key": 1,
               "fastQuery": true,
               "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
+                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
+                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] <n FrameLayout[childCount>2 && childCount<6][text=null][desc=null] >(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true][width<150 && width>height.times(2)]"
               ],
               "snapshotUrls": "https://i.gkd.li/i/13322227"
             },
@@ -16326,6 +16330,11 @@
               "key": 2,
               "matches": "TextView[text=\"广告\"] - @LinearLayout[clickable=true] > [text=\"关闭\"]",
               "snapshotUrls": "https://i.gkd.li/i/13168386"
+            },
+            {
+              "key": 106,
+              "fastQuery": true,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -19653,17 +19662,20 @@
           "fastQuery": true,
           "matchTime": 10000,
           "actionMaximum": 1,
+          "actionMaximumKey": 104,
           "resetMatch": "app",
           "priorityTime": 10000,
           "rules": [
             {
-              "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
-              ],
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "exampleUrls": "https://e.gkd.li/7f58925f-39dd-40c3-a8f1-f6e5268eced4",
               "snapshotUrls": "https://i.gkd.li/i/18046569",
               "excludeSnapshotUrls": "https://i.gkd.li/i/18047812"
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -19989,6 +20001,7 @@
         {
           "key": 0,
           "name": "开屏广告",
+          "fastQuery": true,
           "matchTime": 10000,
           "actionMaximum": 1,
           "resetMatch": "app",
@@ -19997,7 +20010,6 @@
           "rules": [
             {
               "key": 0,
-              "fastQuery": true,
               "matches": "[text*=\"跳过\"][text.length<10][width<500 && height<300][visibleToUser=true]",
               "exampleUrls": "https://e.gkd.li/fda4f30d-877f-4131-ba56-b6a69e3b7e0c",
               "snapshotUrls": "https://i.gkd.li/i/16893223"
@@ -20008,17 +20020,17 @@
               "snapshotUrls": "https://i.gkd.li/i/13056248"
             },
             {
-              "key": 2,
-              "fastQuery": true,
-              "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
-              ],
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "exampleUrls": "https://e.gkd.li/8359b29b-b99e-4b6e-b748-a10a9f17005c",
               "snapshotUrls": [
                 "https://i.gkd.li/i/16901867",
                 "https://i.gkd.li/i/16899125"
               ]
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -21123,6 +21135,7 @@
         {
           "key": 0,
           "name": "开屏广告",
+          "fastQuery": true,
           "matchTime": 10000,
           "actionMaximum": 1,
           "resetMatch": "app",
@@ -21131,19 +21144,18 @@
           "rules": [
             {
               "key": 0,
-              "fastQuery": true,
               "matches": "[text*=\"跳过\"][text.length<10][width<500 && height<300][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/15102179"
             },
             {
-              "key": 2,
-              "fastQuery": true,
-              "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
-              ],
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "exampleUrls": "https://e.gkd.li/ab86d0ac-00f3-46e5-bfbc-c6a37c1c5a23",
               "snapshotUrls": "https://i.gkd.li/i/23600688"
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -22259,14 +22271,18 @@
               ]
             },
             {
-              "key": 1,
-              "matches": "@View[clickable=true] - [text=\"互动广告\"][visibleToUser=true]",
+              "key": 102,
+              "matches": "@[name$=\"View\" || name$=\"LinearLayout\"][clickable=true][childCount<3][width<300 && height<200] -(1,2) [text^=\"互动广告\" || text=\"广告\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/20262129"
             },
             {
-              "key": 2,
-              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"]",
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/20262130"
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -24072,8 +24088,8 @@
           "priorityTime": 10000,
           "rules": [
             {
-              "key": 0,
-              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/15981630"
             },
             {
@@ -24108,6 +24124,10 @@
                 "https://i.gkd.li/i/34494192",
                 "https://i.gkd.li/i/34514159"
               ]
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             },
             {
               "key": 10,
@@ -25439,13 +25459,17 @@
             },
             {
               "key": 2,
-              "matches": "@[id=null][visibleToUser=true][width<121 && height<121][childCount<2][left>prev.width.div(10).times(9)][top>prev.height.div(8).times(7)] <<n [vid=\"root_view\"]",
+              "matches": "@[id=null][text=null][visibleToUser=true][width<121 && height<121][width.times(100).div(height)<=120][childCount<2][left>prev.width.div(10).times(9)][top>prev.height.div(8).times(7)] <<n [vid=\"root_view\"]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/28781063",
                 "https://i.gkd.li/i/28781061",
                 "https://i.gkd.li/i/24189900",
                 "https://i.gkd.li/i/24205810",
                 "https://i.gkd.li/i/28800387"
+              ],
+              "excludeSnapshotUrls": [
+                "https://i.gkd.li/i/37035015",
+                "https://i.gkd.li/i/37035016"
               ],
               "exampleUrls": "https://e.gkd.li/1f431aef-3464-4f53-90e4-3f1bd9cca922"
             },
@@ -26189,13 +26213,13 @@
               "snapshotUrls": "https://i.gkd.li/i/35818023"
             },
             {
-              "key": 1,
-              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/35538338"
             },
             {
-              "key": 2,
-              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(4,5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/36686063",
                 "https://i.gkd.li/i/36686114"
@@ -27089,12 +27113,16 @@
               "snapshotUrls": "https://i.gkd.li/i/16030413"
             },
             {
-              "key": 3,
+              "key": 104,
               "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
+                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
+                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] <n FrameLayout[childCount>2 && childCount<6][text=null][desc=null] >(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true][width<150 && width>height.times(2)]"
               ],
               "snapshotUrls": "https://i.gkd.li/i/13827755"
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -27140,20 +27168,23 @@
         {
           "key": 1,
           "name": "开屏广告",
+          "fastQuery": true,
           "matchTime": 10000,
           "actionMaximum": 1,
+          "actionMaximumKey": 104,
           "resetMatch": "app",
           "priorityTime": 10000,
           "rules": [
             {
-              "fastQuery": true,
-              "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
-              ],
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "exampleUrls": "https://e.gkd.li/71b97b0e-053c-4338-b82a-530c4b759c1c",
               "snapshotUrls": "https://i.gkd.li/i/20796307",
               "excludeSnapshotUrls": "https://i.gkd.li/i/20796034"
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -31717,32 +31748,27 @@
         {
           "key": 0,
           "name": "开屏广告",
+          "fastQuery": true,
           "matchTime": 10000,
           "actionMaximum": 1,
           "resetMatch": "app",
-          "actionMaximumKey": 0,
+          "actionMaximumKey": 104,
           "priorityTime": 10000,
           "rules": [
             {
-              "key": 0,
-              "fastQuery": true,
-              "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
-              ],
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "exampleUrls": "https://m.gkd.li/57941037/6f4561e5-b998-43f9-8848-b6b43d045a3d",
               "snapshotUrls": "https://i.gkd.li/i/14189228"
             },
             {
               "key": 1,
-              "fastQuery": true,
               "matches": "[vid=\"mJumpBtn\"][visibleToUser=true]",
               "exampleUrls": "https://e.gkd.li/28a83ffc-ba28-4d0e-8f28-b48a4a542f23",
               "snapshotUrls": "https://i.gkd.li/i/16486457"
             },
             {
               "key": 2,
-              "fastQuery": true,
               "position": {
                 "left": "width * 0.9007",
                 "top": "width * 0.1603"
@@ -31750,6 +31776,10 @@
               "matches": "[vid=\"animation_view\"]",
               "exampleUrls": "https://m.gkd.li/57941037/ab677b66-4681-4672-a1d6-3b5938e7f374",
               "snapshotUrls": "https://i.gkd.li/i/13264389"
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -32969,9 +32999,9 @@
           ],
           "rules": [
             {
-              "key": 0,
+              "key": 104,
               "actionMaximum": 1,
-              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"Shake\"]",
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/13247610",
                 "https://i.gkd.li/i/13264779",
@@ -33007,10 +33037,10 @@
               ]
             },
             {
-              "key": 3,
+              "key": 106,
               "actionMaximum": 1,
-              "actionMaximumKey": 0,
-              "matches": "@ImageView[childCount=0] < ViewGroup < ViewGroup +(2,3) ViewGroup >2 [text=\"广告\"][visibleToUser=true]",
+              "actionMaximumKey": 104,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/27078867",
                 "https://i.gkd.li/i/27380329"
@@ -34700,17 +34730,14 @@
               "snapshotUrls": "https://i.gkd.li/i/16828285"
             },
             {
-              "key": 2,
-              "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
-              ],
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "exampleUrls": "https://e.gkd.li/d5777afa-927b-4d6d-be67-e92fd2f206cd",
               "snapshotUrls": "https://i.gkd.li/i/18668718"
             },
             {
-              "key": 3,
-              "matches": "@View[clickable=true] - [text=\"互动广告\"]",
+              "key": 102,
+              "matches": "@[name$=\"View\" || name$=\"LinearLayout\"][clickable=true][childCount<3][width<300 && height<200] -(1,2) [text^=\"互动广告\" || text=\"广告\"][visibleToUser=true]",
               "exampleUrls": "https://e.gkd.li/d32ca677-f0c4-49e4-8dfe-f105a9ab1cb9",
               "snapshotUrls": "https://i.gkd.li/i/18668852"
             },
@@ -34725,6 +34752,10 @@
                 "https://i.gkd.li/i/23096608",
                 "https://i.gkd.li/i/24695040"
               ]
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -37853,6 +37884,7 @@
         {
           "key": -1,
           "name": "开屏广告",
+          "fastQuery": true,
           "matchTime": 10000,
           "actionMaximum": 1,
           "resetMatch": "app",
@@ -37860,17 +37892,16 @@
           "priorityTime": 10000,
           "rules": [
             {
-              "key": 0,
-              "fastQuery": true,
-              "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
-              ],
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/14546304"
             },
             {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
+            },
+            {
               "key": 1,
-              "fastQuery": true,
               "matches": "[text*=\"跳过\"][text.length<=10]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/12745095",
@@ -37879,7 +37910,6 @@
             },
             {
               "key": 2,
-              "fastQuery": true,
               "position": {
                 "left": "width * 0.8778",
                 "top": "width * 0.1667"
@@ -39793,29 +39823,29 @@
         {
           "key": 0,
           "name": "开屏广告",
+          "fastQuery": true,
           "matchTime": 10000,
           "actionMaximum": 1,
           "resetMatch": "app",
-          "actionMaximumKey": 0,
+          "actionMaximumKey": 104,
           "priorityTime": 10000,
           "rules": [
             {
-              "key": 0,
-              "fastQuery": true,
-              "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
-              ],
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/14232395"
             },
             {
               "key": 1,
-              "fastQuery": true,
               "matches": "[text^=\"跳过\"][text.length<10][visibleToUser=true]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/15087528",
                 "https://i.gkd.li/i/15148298"
               ]
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -42342,6 +42372,24 @@
               "exampleUrls": "https://e.gkd.li/7a3e26e9-09a1-4237-b987-18e16d46d93a"
             }
           ]
+        },
+        {
+          "key": 10,
+          "name": "功能类-未通过检测-仍要安装",
+          "desc": "坐标点击[仍要安装]",
+          "rules": [
+            {
+              "fastQuery": true,
+              "activityIds": ".FlymePackageInstallerActivity",
+              "position": {
+                "left": "width * 0.8124",
+                "top": "height * 0.7788"
+              },
+              "matches": "[text*=\"仍要安装\"][text*=\"未通过\"][text*=\"检测\"][visibleToUser=true]",
+              "snapshotUrls": "https://i.gkd.li/i/37039730",
+              "exampleUrls": "https://e.gkd.li/f062cb33-4192-4cb4-a0a6-b5cdff3e1bc2"
+            }
+          ]
         }
       ]
     },
@@ -44070,13 +44118,13 @@
               "snapshotUrls": "https://i.gkd.li/i/32143574"
             },
             {
-              "key": 1,
-              "matches": "@ImageView[width<147 && height<147] < [visibleToUser=true] < [childCount=1] +3 ViewGroup >2 [text=\"广告\"]",
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/32141142"
             },
             {
-              "key": 2,
-              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"]",
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/32140212"
             }
           ],
@@ -47635,6 +47683,7 @@
         {
           "key": 0,
           "name": "开屏广告",
+          "fastQuery": true,
           "matchTime": 10000,
           "actionMaximum": 1,
           "resetMatch": "app",
@@ -47643,7 +47692,6 @@
           "rules": [
             {
               "key": 0,
-              "fastQuery": true,
               "matches": "[text*=\"跳过\"][text.length<=10][!(vid=\"ad_skip\")]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/12686132",
@@ -47653,21 +47701,23 @@
             },
             {
               "key": 1,
-              "fastQuery": true,
               "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
+                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
+                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] <n FrameLayout[childCount>2 && childCount<6][text=null][desc=null] >(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true][width<150 && width>height.times(2)]"
               ],
               "snapshotUrls": "https://i.gkd.li/i/12686093"
             },
             {
               "key": 2,
-              "fastQuery": true,
               "matches": "[vid=\"ad_skip\"][clickable=true]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/12667519",
                 "https://i.gkd.li/i/13328425"
               ]
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -47695,6 +47745,7 @@
         {
           "key": 0,
           "name": "开屏广告",
+          "fastQuery": true,
           "matchTime": 10000,
           "actionMaximum": 1,
           "resetMatch": "app",
@@ -47703,7 +47754,6 @@
           "rules": [
             {
               "key": 0,
-              "fastQuery": true,
               "excludeMatches": "[vid=\"ad_skip\"][clickable=false]",
               "matches": "[text*=\"跳过\"][text.length<10][width<500 && height<300][visibleToUser=true]",
               "snapshotUrls": [
@@ -47713,17 +47763,12 @@
               ]
             },
             {
-              "key": 1,
-              "fastQuery": true,
-              "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
-              ],
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/14046124"
             },
             {
               "key": 2,
-              "fastQuery": true,
               "position": {
                 "left": "width * 0.9016",
                 "top": "width * 0.1557"
@@ -47734,6 +47779,10 @@
                 "https://i.gkd.li/i/14900326",
                 "https://i.gkd.li/i/16892947"
               ]
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -51656,10 +51705,17 @@
               "exampleUrls": "https://e.gkd.li/5c6579f4-77bb-4970-851f-087c2f86d6ad"
             },
             {
-              "key": 3,
-              "matches": "@View[clickable=true][width<135 && height<135] <3 FrameLayout <2 FrameLayout < [vid=\"ad_container\"]",
-              "snapshotUrls": "https://i.gkd.li/i/27316377",
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
+              "snapshotUrls": [
+                "https://i.gkd.li/i/27316377",
+                "https://i.gkd.li/i/37012765"
+              ],
               "exampleUrls": "https://e.gkd.li/e7a1e2b1-5694-40cf-9db4-68983de45a9a"
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -55133,6 +55189,7 @@
         {
           "key": 0,
           "name": "开屏广告",
+          "fastQuery": true,
           "matchTime": 10000,
           "actionMaximum": 1,
           "resetMatch": "app",
@@ -55141,7 +55198,6 @@
           "rules": [
             {
               "key": 0,
-              "fastQuery": true,
               "matches": "@[vid^=\"btn_next_\"] - [vid=\"native_ad_container\"]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/12798528",
@@ -55150,7 +55206,6 @@
             },
             {
               "key": 1,
-              "fastQuery": true,
               "matches": "[text*=\"跳过\"][text.length<10][width<500 && height<300][visibleToUser=true]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/13800235",
@@ -55158,13 +55213,13 @@
               ]
             },
             {
-              "key": 2,
-              "fastQuery": true,
-              "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
-              ],
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/16118464"
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -56222,12 +56277,13 @@
               "excludeSnapshotUrls": "https://i.gkd.li/i/15048376"
             },
             {
-              "key": 2,
-              "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
-              ],
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/24539634"
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -56806,12 +56862,16 @@
               "snapshotUrls": "https://i.gkd.li/i/30690903"
             },
             {
-              "key": 3,
-              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/23549504",
                 "https://i.gkd.li/i/23549553"
               ]
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -58471,6 +58531,7 @@
         {
           "key": 0,
           "name": "开屏广告",
+          "fastQuery": true,
           "matchTime": 10000,
           "actionMaximum": 1,
           "resetMatch": "app",
@@ -58479,22 +58540,16 @@
           "rules": [
             {
               "key": 0,
-              "fastQuery": true,
               "matches": "[text*=\"跳过\"][text.length<10][width<500 && height<300][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/16322789"
             },
             {
-              "key": 1,
-              "fastQuery": true,
-              "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
-              ],
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/16333782"
             },
             {
               "key": 2,
-              "fastQuery": true,
               "matches": "[vid=\"ms_skipView\"]",
               "exampleUrls": "https://e.gkd.li/4b7fd3fe-8467-49e3-93af-64515416911c",
               "snapshotUrls": "https://i.gkd.li/i/16860311",
@@ -58502,7 +58557,6 @@
             },
             {
               "key": 3,
-              "fastQuery": true,
               "position": {
                 "left": "width * 0.9041",
                 "top": "width * 0.1598"
@@ -58510,6 +58564,10 @@
               "matches": "[vid=\"animation_view\"][visibleToUser=true]",
               "exampleUrls": "https://e.gkd.li/6bca4f19-320d-42e4-affb-4667a8112653",
               "snapshotUrls": "https://i.gkd.li/i/17565808"
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -58786,8 +58844,8 @@
               "excludeSnapshotUrls": "https://i.gkd.li/i/20882935"
             },
             {
-              "key": 1,
-              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/20883248"
             },
             {
@@ -58799,6 +58857,10 @@
               "key": 3,
               "matches": "@View[id=null][text=null][desc=null][clickable=true][height<123] - LinearLayout >2 [text*=\"广告\"][text.length<10]",
               "snapshotUrls": "https://i.gkd.li/i/28449513"
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -59271,13 +59333,13 @@
               ]
             },
             {
-              "key": 2,
-              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/35850701"
             },
             {
-              "key": 3,
-              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text=\"广告\"][visibleToUser=true]",
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/35778200"
             },
             {
@@ -60717,12 +60779,13 @@
               ]
             },
             {
-              "key": 1,
-              "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
-              ],
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/24635516"
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -62002,17 +62065,19 @@
               ]
             },
             {
-              "key": 1,
-              "matches": "TextView[width<114 && height<67] - @View[clickable=true][visibleToUser=true][width<135] <3 FrameLayout[childCount=4][getChild(1).getChild(0).childCount=3] <2 FrameLayout[childCount=2][getChild(0).width=0] < [vid=\"show_layout\"]",
+              "key": 104,
+              "anyMatches": [
+                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
+                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] <n FrameLayout[childCount>2 && childCount<6][text=null][desc=null] >(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true][width<150 && width>height.times(2)]"
+              ],
               "snapshotUrls": [
                 "https://i.gkd.li/i/30968922",
                 "https://i.gkd.li/i/31332983"
               ]
             },
             {
-              "key": 2,
-              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-              "snapshotUrls": "https://i.gkd.li/i/30968922"
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -64809,6 +64874,7 @@
         {
           "key": -1,
           "name": "开屏广告",
+          "fastQuery": true,
           "matchTime": 10000,
           "actionMaximum": 1,
           "resetMatch": "app",
@@ -64817,7 +64883,6 @@
           "rules": [
             {
               "key": 0,
-              "fastQuery": true,
               "matches": "[text*=\"跳过\"][text.length<10][width<500 && height<300][visibleToUser=true]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/15858014",
@@ -64825,16 +64890,13 @@
               ]
             },
             {
-              "key": 1,
-              "fastQuery": true,
-              "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
-              ],
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/15858023"
             },
             {
               "key": 2,
+              "name": "坐标点击[跳过]",
               "position": {
                 "left": "width * 0.8903",
                 "top": "width * 0.1342"
@@ -64847,11 +64909,14 @@
             },
             {
               "key": 3,
-              "fastQuery": true,
               "activityIds": ".media.browse.MediaActivity",
               "matches": "RelativeLayout[childCount=7] > @[vid=\"ms_skipView\"][visibleToUser=true] + LinearLayout[vid=\"ms_shakeRoot\"] > [text*=\"点击按钮\"] ",
               "exampleUrls": "https://e.gkd.li/4958c49b-32d2-4b99-865a-e39fb7183b98",
               "snapshotUrls": "https://i.gkd.li/i/25619083"
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -65102,6 +65167,7 @@
         {
           "key": 0,
           "name": "开屏广告",
+          "fastQuery": true,
           "matchTime": 10000,
           "actionMaximum": 1,
           "resetMatch": "app",
@@ -65110,7 +65176,6 @@
           "rules": [
             {
               "key": 0,
-              "fastQuery": true,
               "matches": "[text^=\"跳过\"][text.length<10]",
               "snapshotUrls": [
                 "https://i.gkd.li/i/13264387",
@@ -65119,18 +65184,17 @@
             },
             {
               "key": 1,
-              "fastQuery": true,
               "matches": "@ImageView - [text=\"|\"]",
               "snapshotUrls": "https://i.gkd.li/i/13264377"
             },
             {
-              "key": 2,
-              "fastQuery": true,
-              "anyMatches": [
-                "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0] <n FrameLayout[childCount>2][text=null][desc=null] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]",
-                "FrameLayout > FrameLayout[childCount>2][text=null][desc=null] > @View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200&&height<200] +(1,2) TextView[index=parent.childCount.minus(1)][childCount=0][visibleToUser=true]"
-              ],
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]",
               "snapshotUrls": "https://i.gkd.li/i/15258457"
+            },
+            {
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             }
           ],
           "order": -10
@@ -67543,25 +67607,25 @@
           "fastQuery": true,
           "matchTime": 10000,
           "actionMaximum": 1,
-          "actionMaximumKey": 0,
+          "actionMaximumKey": 101,
           "resetMatch": "app",
           "priorityTime": 10000,
           "rules": [
             {
-              "key": 0,
+              "key": 101,
               "matches": "[text*=\"跳过\"][text.length<10][width<500 && height<300][visibleToUser=true]"
             },
             {
-              "key": 1,
+              "key": 102,
               "matches": "@[name$=\"View\" || name$=\"LinearLayout\"][clickable=true][childCount<3][width<300 && height<200] -(1,2) [text^=\"互动广告\" || text=\"广告\"][visibleToUser=true]"
             },
             {
-              "key": 2,
-              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+6) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\"][visibleToUser=true]"
+              "key": 104,
+              "matches": "@View[text=null][clickable=true][childCount=0][visibleToUser=true][width<200 && height<200] -(1,2) FrameLayout[text=null][desc=null][(childCount=1 && parent.childCount>2 && parent.getChild(parent.childCount.minus(1)).name$=\"TextView\") || (childCount=3 && getChild(2).name$=\"TextView\")] >(n+5) [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             },
             {
-              "key": 3,
-              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount=5][parent.desc=\"virtualNode\"] >4 [text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\"][visibleToUser=true]"
+              "key": 106,
+              "matches": "@ImageView[visibleToUser=true] < [childCount=1][width<200 && height<200] < ViewGroup[width>=720] <n ViewGroup[id=null][text=null][desc.length=6][childCount>3][parent.desc=\"virtualNode\"] >(3,4,5) [text=\"广告\" || text*=\"第三方应用\" || text*=\"扭动手机\" || text*=\"点击或上滑\" || text*=\"省钱好物\" || text*=\"扭一扭\" || text=\"向上滑动\" || text*=\"落地页\" || text*=\"三方APP\"][visibleToUser=true]"
             },
             {
               "key": 4,
